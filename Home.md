@@ -1,2 +1,2 @@
 Welcome to the cataloguing wiki!
-1. (ImportCatalogue)[Import-CatalogueRecord]
+1. [ImportCatalogue](Import-CatalogueRecord)
