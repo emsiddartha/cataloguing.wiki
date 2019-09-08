@@ -905,3 +905,13 @@ RESPONSE
     "requestId": "488b23b1-a842-4425-a46a-6c4cd59cc7dd"
 }
 ```
+
+ERROR CODES
+
+`
+400 - BAD REQUEST
+`
+
+`
+400 - BAD MARC RECORD
+`
