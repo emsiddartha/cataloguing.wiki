@@ -1,6 +1,6 @@
 URL
 
-`http://localhost:8081/cataloguing/importCatalogue/parse`
+`http://localhost:8081/cataloguing/importCatalogue/v1/parse`
 
 METHOD
 
